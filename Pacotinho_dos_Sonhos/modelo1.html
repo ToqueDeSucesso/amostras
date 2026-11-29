@@ -66,17 +66,19 @@
 <body class="bg-brand-cream text-brand-espresso font-sans antialiased selection:bg-brand-amber selection:text-white">
 
   <!-- TOPBAR DE LOCALIZAÇÃO E CONTATO -->
-  <div class="bg-brand-espresso text-amber-50 text-xs sm:text-sm py-2 px-4">
+  <div class="relative z-30 bg-brand-espresso text-amber-50 text-[11px] sm:text-xs py-2 px-3 sm:px-4 border-b border-white/10">
     <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-2 font-medium">
-        <a href="https://share.google/wL5vMi3FPuWS8EIBC" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 px-2.5 py-0.5 rounded-full font-semibold transition-colors">
-          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400"></i> Ver avaliações reais no Google
+      <div class="flex items-center gap-2 font-medium min-w-0">
+        <a href="https://share.google/wL5vMi3FPuWS8EIBC" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 px-2.5 py-0.5 rounded-full font-semibold transition-colors whitespace-nowrap">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i>
+          <span>Ver avaliações reais no Google</span>
         </a>
-        <span class="hidden md:inline text-amber-200/80">• Confeitaria e Cafeteria no Bairro Santana</span>
+        <span class="hidden md:inline text-amber-200/80 truncate">• Confeitaria e Cafeteria no Bairro Santana</span>
       </div>
-      <div class="flex items-center gap-3 text-amber-100/90">
-        <span class="inline-flex items-center gap-1">
-          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400"></i> R. Santana, 1246 - Porto Alegre/RS
+      <div class="flex items-center gap-2 text-amber-100/90">
+        <span class="inline-flex items-center gap-1 whitespace-nowrap">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i>
+          <span>R. Santana, 1246 - Porto Alegre/RS</span>
         </span>
       </div>
     </div>
@@ -84,14 +86,14 @@
 
   <!-- 1. CABEÇALHO FIXO (NAVBAR) -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-amber-100 shadow-sm">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-brand-amber to-brand-rose flex items-center justify-center text-white shadow-md">
+    <div class="max-w-6xl mx-auto px-3.5 sm:px-6 min-h-[68px] sm:min-h-[80px] py-2.5 flex items-center justify-between gap-2">
+      <a href="#" class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
+        <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-brand-amber to-brand-rose flex items-center justify-center text-white shadow-md shrink-0">
           <i data-lucide="Cake" class="w-5 h-5 sm:w-6 sm:h-6"></i>
         </div>
-        <div>
-          <span class="font-display font-extrabold text-lg sm:text-xl leading-none block text-brand-espresso">Pacotinho dos Sonhos</span>
-          <span class="text-xs text-brand-caramel font-semibold tracking-wide uppercase">Confeitaria & Cafeteria</span>
+        <div class="min-w-0 py-0.5">
+          <span class="font-display font-extrabold text-base sm:text-xl leading-snug block text-brand-espresso truncate">Pacotinho dos Sonhos</span>
+          <span class="text-[10px] sm:text-xs text-brand-caramel font-semibold tracking-wide uppercase block leading-tight truncate">Confeitaria & Cafeteria</span>
         </div>
       </a>
 
@@ -103,14 +105,14 @@
         <a href="#localizacao" class="hover:text-brand-amber transition-colors">Localização</a>
       </nav>
 
-      <div class="flex items-center gap-2">
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
         <a href="https://wa.me/5551995188229?text=Ol%C3%A1%2C%20equipe%20da%20Pacotinho%20dos%20Sonhos!%20Vi%20o%20site%20e%20gostaria%20de%20fazer%20um%20pedido%20ou%20consultar%20o%20card%C3%A1pio%20de%20hoje."
            target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl shadow-md hover:shadow-lg transition-all active:scale-95">
-          <i data-lucide="message-circle" class="w-4 h-4"></i>
-          <span>Pedir no WhatsApp</span>
+           class="inline-flex items-center gap-1.5 sm:gap-2 bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-sm px-3 sm:px-5 py-2 sm:py-3 rounded-xl shadow-md hover:shadow-lg transition-all active:scale-95 whitespace-nowrap">
+          <i data-lucide="message-circle" class="w-4 h-4 shrink-0"></i>
+          <span>Pedir<span class="hidden xs:inline sm:inline"> no WhatsApp</span></span>
         </a>
-        <button id="mobile-menu-btn" aria-label="Abrir Menu" class="md:hidden p-2 rounded-lg text-brand-espresso hover:bg-amber-50">
+        <button id="mobile-menu-btn" aria-label="Abrir Menu" class="md:hidden p-2 rounded-lg text-brand-espresso hover:bg-amber-50 shrink-0">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
       </div>
@@ -131,10 +133,10 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
       <div class="lg:col-span-7 space-y-5">
         <a href="https://share.google/wL5vMi3FPuWS8EIBC" target="_blank" rel="noopener noreferrer"
-           class="inline-flex flex-wrap items-center gap-2 bg-white border border-amber-200 shadow-sm px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-brand-espresso hover:border-brand-amber transition-all">
-          <i data-lucide="message-square" class="w-4 h-4 text-brand-amber"></i>
-          <span>Perfil Oficial no Google • <strong class="text-brand-caramel underline">Ver avaliações reais no Google</strong></span>
-          <i data-lucide="external-link" class="w-3.5 h-3.5 text-brand-amber"></i>
+           class="inline-flex items-center gap-1.5 sm:gap-2 max-w-full bg-white border border-amber-200 shadow-sm px-3 sm:px-3.5 py-1.5 rounded-full text-[11px] sm:text-sm font-semibold text-brand-espresso hover:border-brand-amber transition-all">
+          <i data-lucide="message-square" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-amber shrink-0"></i>
+          <span class="leading-tight">Perfil Oficial no Google • <strong class="text-brand-caramel underline">Ver avaliações reais no Google</strong></span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5 text-brand-amber shrink-0"></i>
         </a>
 
         <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-brand-espresso leading-tight">

@@ -65,15 +65,15 @@
 <body class="bg-lounge-dark text-lounge-cream font-sans antialiased selection:bg-lounge-amber selection:text-lounge-dark">
 
   <!-- 1. CABEÇALHO FIXO (GLASSMORPHISM DARK) -->
-  <header class="fixed top-0 inset-x-0 z-40 bg-lounge-dark/80 backdrop-blur-xl border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
-        <span class="w-10 h-10 rounded-full bg-gradient-to-tr from-lounge-amber to-lounge-rose flex items-center justify-center text-lounge-dark font-extrabold shadow-lg shadow-amber-500/20">
-          <i data-lucide="sparkles" class="w-5 h-5"></i>
+  <header class="sticky top-0 z-40 bg-lounge-dark/90 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-3.5 sm:px-6 min-h-[72px] sm:min-h-[80px] py-2.5 flex items-center justify-between gap-2">
+      <a href="#" class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+        <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gradient-to-tr from-lounge-amber to-lounge-rose flex items-center justify-center text-lounge-dark font-extrabold shadow-lg shadow-amber-500/20 shrink-0">
+          <i data-lucide="sparkles" class="w-4 h-4 sm:w-5 sm:h-5"></i>
         </span>
-        <div>
-          <span class="font-display font-bold text-lg sm:text-xl text-white block leading-none">Pacotinho dos Sonhos</span>
-          <span class="text-[11px] text-amber-400/90 uppercase tracking-widest font-semibold">Confeitaria & Cafeteria</span>
+        <div class="min-w-0 py-0.5">
+          <span class="font-display font-bold text-base sm:text-xl text-white block leading-snug truncate">Pacotinho dos Sonhos</span>
+          <span class="text-[10px] sm:text-[11px] text-amber-400/90 uppercase tracking-wider sm:tracking-widest font-semibold block leading-tight truncate">Confeitaria & Cafeteria</span>
         </div>
       </a>
 
@@ -86,15 +86,15 @@
 
       <a href="https://wa.me/5551995188229?text=Ol%C3%A1%2C%20equipe%20da%20Pacotinho%20dos%20Sonhos!%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20pelo%20WhatsApp."
          target="_blank" rel="noopener noreferrer"
-         class="inline-flex items-center gap-2 bg-gradient-to-r from-lounge-amber to-amber-500 hover:from-amber-400 hover:to-amber-500 text-lounge-dark font-bold text-xs sm:text-sm px-5 py-3 rounded-full shadow-lg shadow-amber-500/20 transition-all hover:scale-105">
-        <i data-lucide="message-circle" class="w-4 h-4"></i>
-        <span>Pedir pelo WhatsApp</span>
+         class="inline-flex items-center gap-1.5 sm:gap-2 bg-gradient-to-r from-lounge-amber to-amber-500 hover:from-amber-400 hover:to-amber-500 text-lounge-dark font-bold text-xs sm:text-sm px-3.5 sm:px-5 py-2.5 sm:py-3 rounded-full shadow-lg shadow-amber-500/20 transition-all hover:scale-105 shrink-0 whitespace-nowrap">
+        <i data-lucide="message-circle" class="w-4 h-4 shrink-0"></i>
+        <span>Pedir<span class="hidden sm:inline"> pelo WhatsApp</span></span>
       </a>
     </div>
   </header>
 
   <!-- 2. HERO SECTION IMERSIVA (DARK MODE + IMPACTO VISUAL) -->
-  <section class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 overflow-hidden">
+  <section class="relative pt-8 pb-16 sm:pt-14 sm:pb-24 overflow-hidden">
     <!-- Brilho de Fundo -->
     <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[650px] h-[350px] bg-amber-500/15 blur-[130px] pointer-events-none"></div>
 
@@ -102,12 +102,12 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-7 space-y-6">
           <a href="https://share.google/wL5vMi3FPuWS8EIBC" target="_blank" rel="noopener noreferrer"
-             class="inline-flex flex-wrap items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/15 backdrop-blur-md px-4 py-2 rounded-full text-xs sm:text-sm transition-colors">
-            <span class="flex items-center gap-1.5 text-lounge-amber font-bold">
-              <i data-lucide="map-pin" class="w-4 h-4"></i> Perfil Oficial no Google
+             class="inline-flex items-center gap-1.5 sm:gap-2 max-w-full bg-white/5 hover:bg-white/10 border border-white/15 backdrop-blur-md px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-sm transition-colors">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-lounge-amber shrink-0"></i>
+            <span class="leading-tight text-stone-200 font-semibold">
+              <strong class="text-lounge-amber">Perfil Oficial no Google</strong> • <span class="text-amber-200 underline">Ver avaliações reais no Google</span>
             </span>
-            <span class="text-stone-500">•</span>
-            <span class="text-amber-200 font-semibold underline">Ver avaliações reais no Google</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 text-lounge-amber shrink-0"></i>
           </a>
 
           <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl leading-[1.06] text-white">
